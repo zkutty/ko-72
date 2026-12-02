@@ -4305,5 +4305,98 @@
       "closing": "庭先では、主を失った蜘蛛の糸に紅葉が一枚ひっかかり、風の中でゆるやかに回り続けている。"
     },
     "_sent_on": "2026-11-27"
+  },
+  "66": {
+    "en": {
+      "summary": "The first golden blush appears on wild tachibana citrus, signaling winter's quiet arrival as frost settles into the morning air.",
+      "opening": "In the pale light of early December, the tachibana—Japan's ancient native citrus—begins its slow transformation from green to gold. The air carries a faint, bitter-sweet fragrance where these small fruits hang in temple gardens and old farmsteads. Frost etches patterns on fallen leaves, and the world draws inward, conserving warmth.",
+      "nature_notes": "Migratory birds have settled into their winter territories, and the calls of winter thrushes echo through bare-branched forests. Camellias begin opening their waxy petals in sheltered spots, their deep reds startling against grey skies. Rivers run clear and cold, their surfaces sometimes steaming in the frigid dawn.",
+      "seasonal_produce": {
+        "fruits": [
+          "Tachibana (wild Japanese citrus)",
+          "Mikan (satsuma mandarin)",
+          "Yuzu (Japanese citron)",
+          "Kaki (persimmon)"
+        ],
+        "vegetables": [
+          "Napa cabbage",
+          "Japanese leek (naga-negi)",
+          "Daikon radish",
+          "Shungiku (edible chrysanthemum greens)"
+        ],
+        "fish": [
+          "Hirame (olive flounder)",
+          "Fugu (tiger puffer)",
+          "Buri (Japanese amberjack)"
+        ]
+      },
+      "seasonal_dishes": [
+        {
+          "name": "Fugu-sashi",
+          "description": "Paper-thin slices of puffer fish arranged like chrysanthemum petals, the season's first fugu offerings marking winter's true beginning."
+        },
+        {
+          "name": "Kabu to yuzu no asazuke",
+          "description": "Quick-pickled turnips with yuzu peel, capturing the citrus brightness that defines this moment of ripening."
+        },
+        {
+          "name": "Negima-yaki",
+          "description": "Skewered leeks and duck grilled over charcoal, the sweetness of frost-touched negi at its peak."
+        }
+      ],
+      "cultural_note": "The tachibana holds special significance as Japan's only native citrus, appearing on the imperial crest and planted in pairs at the Kyoto Imperial Palace since ancient times. Its evergreen leaves symbolize constancy and longevity, while its transformation to gold at winter's threshold embodies the Japanese aesthetic of finding beauty in subtle seasonal shifts. The fruit itself is too bitter for eating fresh but is treasured for its fragrance and medicinal properties.",
+      "haiku": {
+        "japanese": "橘の黄にはじまりぬ冬籠り",
+        "romaji": "tachibana no / ki ni hajimarinu / fuyugomori",
+        "english": "tachibana turns gold— / and so begins the season / of winter seclusion"
+      },
+      "closing": "In a ceramic dish, a single tachibana rests beside its dark leaves—winter's first lantern, lit from within."
+    },
+    "ja": {
+      "summary": "橘が緑から黄へとゆるやかに色づき始め、霜の降りる朝に冬の気配が深まる。",
+      "opening": "師走の淡い光の中、日本古来の柑橘である橘が、ようやく黄金色に染まり始める。神社の境内や古い農家の庭先に実る小さな果実からは、ほのかに苦甘い香りが漂う。霜が落葉に白い模様を描き、世界は静かに内へと向かう。",
+      "nature_notes": "渡り鳥たちは冬の居場所に落ち着き、裸木の森に鶫の声が響く。椿が日だまりで蝋のような花弁を開き始め、灰色の空に深紅が鮮やかに映える。川は澄んで冷たく、明け方には水面から湯気が立つこともある。",
+      "seasonal_produce": {
+        "fruits": [
+          "橘",
+          "蜜柑",
+          "柚子",
+          "柿"
+        ],
+        "vegetables": [
+          "白菜",
+          "長葱",
+          "大根",
+          "春菊"
+        ],
+        "fish": [
+          "鮃（ひらめ）",
+          "河豚",
+          "鰤"
+        ]
+      },
+      "seasonal_dishes": [
+        {
+          "name": "河豚刺し",
+          "description": "薄く引いた河豚の身を菊の花のように盛り付けた一皿、冬の到来を告げる初物の贅沢。"
+        },
+        {
+          "name": "蕪と柚子の浅漬け",
+          "description": "柚子の皮を添えた蕪の浅漬け、色づく柑橘の季節にふさわしい爽やかな香り。"
+        },
+        {
+          "name": "葱間焼き",
+          "description": "霜に当たって甘みを増した葱と鴨を炭火で焼き上げる、冬の串焼き。"
+        }
+      ],
+      "cultural_note": "橘は日本唯一の在来柑橘として、古くから特別な存在であった。京都御所の紫宸殿には「右近の橘」が植えられ、常緑の葉は永遠を、冬に黄ばむ実は季節の移ろいを象徴する。果実は生食には向かぬほど苦いが、その芳香と薬効は珍重され、日本人の美意識と季節感の原点ともいえる存在である。",
+      "haiku": {
+        "japanese": "橘の黄にはじまりぬ冬籠り",
+        "romaji": "tachibana no / ki ni hajimarinu / fuyugomori",
+        "english": "tachibana turns gold— / and so begins the season / of winter seclusion"
+      },
+      "closing": "器に置かれた一つの橘、濃い緑の葉に添えられて——冬の灯、内から照らす。"
+    },
+    "_sent_on": "2026-12-02"
   }
 }

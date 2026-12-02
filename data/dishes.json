@@ -159,6 +159,14 @@
     "season": "Early summer through mid-August, when pods are plump but still bright green",
     "source": "edamame no shio-yude"
   },
+  "fugu-sashi": {
+    "name_en": "Thinly sliced pufferfish sashimi",
+    "name_jp": "河豚刺し",
+    "name_romaji": "fugu-sashi",
+    "note": "Paper-thin slices of tiger pufferfish arranged in translucent chrysanthemum or crane patterns on painted porcelain, eaten with ponzu and thin-sliced scallion. The fish reaches peak flavor as cold currents firm its flesh, and licensed kitchens serve it through the chill months when fugu season opens in October and closes with the spring warmth.",
+    "season": "Deep winter, from late autumn through early spring",
+    "source": "Fugu-sashi"
+  },
   "furofuki-daikon": {
     "name_en": "Simmered daikon with miso",
     "name_jp": "風呂吹き大根",
@@ -406,6 +414,14 @@
     "note": "Small white turnips are braised until yielding in dashi, then finished with seasoned crumbled chicken or pork that clings to each tender wedge. The dish belongs to the weeks after the first hard frost, when kabu develop a dense sweetness that only cold nights can coax from the root.",
     "season": "Late autumn through early winter, when frost-touched turnips reach their sweetest",
     "source": "Kabu no soboro-ni"
+  },
+  "kabu-to-yuzu-no-asazuke": {
+    "name_en": "Quick-pickled turnip with yuzu",
+    "name_jp": "蕪と柚子の浅漬け",
+    "name_romaji": "kabu to yuzu no asazuke",
+    "note": "Small white turnips are sliced thin and pressed briefly with salt and strips of yuzu peel, releasing a bright, citrus-floral brine that clings to each translucent crescent. The dish appears just as yuzu reaches its fragrant peak in December, the yellow rind a fleeting luxury before the fruit's essential oils fade with the year.",
+    "season": "Early winter, when the first hard frosts sweeten the turnips",
+    "source": "Kabu to yuzu no asazuke"
   },
   "kaki-no-namer": {
     "name_en": "Minced persimmon tartare",
@@ -798,6 +814,14 @@
     "note": "A thin wheat batter pancake heaped with sliced green onions, cooked on a griddle until the edges crisp and the negi turn soft and sweet, finished with soy sauce or ponzu rather than the thick sauce of its cousin okonomiyaki. The dish belongs to the cold months when Kujo negi from Kyoto and other regional varieties concentrate their sugars after the first hard frosts, their white shanks becoming mild enough to eat in generous quantities.",
     "season": "Late autumn through winter, when frost-sweetened negi reach their peak",
     "source": "Negi-yaki"
+  },
+  "negima-yaki": {
+    "name_en": "Grilled leek and tuna skewers",
+    "name_jp": "葱鮪焼き",
+    "name_romaji": "negima-yaki",
+    "note": "Alternating chunks of fatty tuna belly and thick negi leek segments are threaded onto skewers and grilled over charcoal, the fish fat rendering into the charred leek layers. Winter-stored negi develop concentrated sugars after frost, their white shanks turning almost custard-soft against the seared maguro — a pairing born when both ingredients peak together in the cold months.",
+    "season": "Deep winter, when leeks reach their sweetest",
+    "source": "Negima-yaki"
   },
   "ohagi": {
     "name_en": "Sweet rice balls coated in red bean paste",

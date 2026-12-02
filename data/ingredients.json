@@ -215,6 +215,15 @@
     "peak": "Late summer through early autumn, when the air turns crisp and vine leaves begin to bronze",
     "source": "Budō (Japanese grapes)"
   },
+  "buri-japanese-amberjack": {
+    "category": "fish",
+    "name_en": "Japanese amberjack",
+    "name_jp": "鰤",
+    "name_romaji": "buri",
+    "note": "A muscular fish that reaches its peak as winter tightens, the flesh now ribboned with creamy fat that melts against the tongue in sashimi or caramelizes under a teriyaki glaze. Called 'buri' only when fully grown, it marks the turning of the year — a celebratory presence on New Year's tables from Hokuriku to Kyushu, its rich belly meat a promise of abundance.",
+    "peak": "Deep winter, when cold seas concentrate the fat beneath the skin",
+    "source": "Buri (Japanese amberjack)"
+  },
   "buri-yellowtail": {
     "category": "fish",
     "name_en": "Yellowtail",
@@ -394,6 +403,15 @@
     "note": "A flatfish whose paper-thin sashimi reveals an almost translucent sweetness, the meat gaining density and fat as winter deepens. In the Japanese kitchen, karei appears as engawa—the prized fin-edge muscle—or simmered whole in soy and ginger, a dish that speaks of shortened days and the patience of slow cooking.",
     "peak": "Late autumn through winter, when cold currents firm the flesh",
     "source": "Flounder"
+  },
+  "fugu-tiger-puffer": {
+    "category": "fish",
+    "name_en": "Tiger puffer",
+    "name_jp": "虎河豚",
+    "name_romaji": "torafugu",
+    "note": "The most prized of all fugu, its translucent white flesh is sliced thin enough to see the pattern of the serving plate beneath — a texture at once yielding and faintly resistant, clean as winter air. Licensed masters prepare it for year-end gatherings and New Year celebrations, when the danger of the fish becomes a kind of seasonal daring, a small wager with fate as the old year dies.",
+    "peak": "Deep winter, when cold currents firm the flesh and concentrate umami beneath the skin",
+    "source": "Fugu (tiger puffer)"
   },
   "fuki-butterbur": {
     "category": "vegetable",
@@ -709,6 +727,15 @@
     "note": "Named for the sixteen seeds that line each slender pod, these beans snap with a grassy sweetness and cook to a silken texture that green beans cannot match. In the Obon season, they appear in shōjin ryōri offerings and simple ohitashi, their deep green a quiet counterpoint to the summer's relentless brightness.",
     "peak": "High summer, when the cicadas reach full chorus",
     "source": "Jūroku-sasage (yard-long beans)"
+  },
+  "japanese-leek-naga-negi": {
+    "category": "vegetable",
+    "name_en": "Japanese leek",
+    "name_jp": "長葱",
+    "name_romaji": "naga-negi",
+    "note": "The long white shaft, blanched by mounding soil against the growing stalk, turns silken and almost custard-like when grilled over charcoal or simmered in hot pots. It is the essential companion to winter nabe, releasing its mild sweetness into the communal broth while the year turns toward its coldest days.",
+    "peak": "Deep winter, when frost sweetens the white stems",
+    "source": "Japanese leek (naga-negi)"
   },
   "japanese-leek-negi": {
     "category": "vegetable",
@@ -1933,6 +1960,15 @@
     "peak": "Late autumn through winter, when cold deepens their fragrance",
     "source": "Shungiku (chrysanthemum greens)"
   },
+  "shungiku-edible-chrysanthemum-greens": {
+    "category": "vegetable",
+    "name_en": "Chrysanthemum greens",
+    "name_jp": "春菊",
+    "name_romaji": "shungiku",
+    "note": "These serrated leaves carry a resinous, almost medicinal bitterness that cuts through the richness of bubbling hot pots, their aroma releasing the moment they touch the broth. Added in the final seconds of cooking, shungiku marks the nabe season—that time when families gather around a single simmering pot as darkness falls early.",
+    "peak": "Late autumn through winter, when cold nights concentrate their oils",
+    "source": "Shungiku (edible chrysanthemum greens)"
+  },
   "shungiku-garland-chrysanthemum": {
     "category": "vegetable",
     "name_en": "Garland chrysanthemum",
@@ -2148,6 +2184,15 @@
     "note": "Despite its name suggesting winter, this pale gourd reaches its prime in July and August, its translucent flesh turning almost glass-like when simmered in dashi, cooling the body from within. The name speaks to its remarkable keeping quality — harvested in summer's blaze, it waits patiently in the pantry until the first frosts, a bridge between seasons stored in a single rind.",
     "peak": "High summer, when cicadas drone through the humid afternoons",
     "source": "tōgan (winter melon)"
+  },
+  "tachibana-wild-japanese-citrus": {
+    "category": "fruit",
+    "name_en": "Tachibana orange",
+    "name_jp": "橘",
+    "name_romaji": "tachibana",
+    "note": "This ancient wild citrus, ancestor to cultivated Japanese varieties, bears small bitter fruits with an intensely aromatic rind — more valued for fragrance than sweetness, the oil sharp and resinous on the fingertips. Sacred since the Kojiki, tachibana appears on imperial crests and frames the Kyoto palace gardens, its evergreen branches symbolizing constancy while its blossoms mark the threshold between spring's end and summer's humid arrival.",
+    "peak": "Late spring into early summer, when the blossoms scent the warm air before fruit sets",
+    "source": "Tachibana (wild Japanese citrus)"
   },
   "tai-sea-bream": {
     "category": "fish",
@@ -2418,5 +2463,14 @@
     "note": "These early-harvest yuzu arrive with thin, intensely aromatic skin still tinged green, their oil-rich zest releasing a bright, floral perfume sharper than the mellower winter fruit to come. In the Japanese kitchen, this citrus marks the threshold between autumn's last warmth and winter's arrival — its juice brightening hot pots, its zest scattered over simmered dishes as the year turns inward.",
     "peak": "Early winter, as the first frost sharpens the air",
     "source": "Yuzu (citrus, early harvest)"
+  },
+  "yuzu-japanese-citron": {
+    "category": "fruit",
+    "name_en": "Yuzu",
+    "name_jp": "柚子",
+    "name_romaji": "yuzu",
+    "note": "A citrus prized not for its flesh but for its intensely aromatic rind and juice — the oils release a floral, pine-edged brightness that cuts through the heaviness of winter dishes. Sliced into hot pots, squeezed over grilled fish, or floated whole in the winter solstice bath, yuzu marks the year's darkest days with sharp, clarifying scent.",
+    "peak": "Late autumn through winter solstice, when frost sharpens its fragrance",
+    "source": "Yuzu (Japanese citron)"
   }
 }
