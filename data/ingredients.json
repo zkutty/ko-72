@@ -71,6 +71,15 @@
     "peak": "Deep winter, when the Joban coast waters reach their coldest",
     "source": "Anglerfish (ankō)"
   },
+  "ankou-monkfish": {
+    "category": "fish",
+    "name_en": "Monkfish",
+    "name_jp": "鮟鱇",
+    "name_romaji": "ankō",
+    "note": "A bottom-dwelling fish prized for its gelatinous flesh and supremely fatty liver, ankimo, which rivals foie gras in its silken, briny decadence. In the coldest months, fishing ports along Ibaraki's coast hold ankō-nabe festivals, where the whole fish is used in hot pots that warm bodies against the bitter sea winds.",
+    "peak": "Deep winter, from December through February when the liver reaches its richest state",
+    "source": "Ankou (monkfish)"
+  },
   "aoyuzu-green-yuzu": {
     "category": "vegetable",
     "name_en": "Green yuzu",
@@ -1453,6 +1462,15 @@
     "peak": "Deep winter, when frost sweetens the buried whites",
     "source": "Negi (Japanese leek)"
   },
+  "negi-japanese-long-onion": {
+    "category": "vegetable",
+    "name_en": "Japanese long onion",
+    "name_jp": "葱",
+    "name_romaji": "negi",
+    "note": "The long white stems, blanched by mounding soil against the stalks, turn creamy-soft when grilled until charred at the edges, releasing a sweetness that only cold nights can coax from alliums. Essential to nabemono and yakitori alike, negi marks the season when Japanese kitchens turn inward, building warmth from the inside out.",
+    "peak": "Deep winter, when frost sweetens the pale shafts",
+    "source": "Negi (Japanese long onion)"
+  },
   "new-garlic": {
     "category": "vegetable",
     "name_en": "New garlic",
@@ -2472,5 +2490,14 @@
     "note": "A citrus prized not for its flesh but for its intensely aromatic rind and juice — the oils release a floral, pine-edged brightness that cuts through the heaviness of winter dishes. Sliced into hot pots, squeezed over grilled fish, or floated whole in the winter solstice bath, yuzu marks the year's darkest days with sharp, clarifying scent.",
     "peak": "Late autumn through winter solstice, when frost sharpens its fragrance",
     "source": "Yuzu (Japanese citron)"
+  },
+  "yuzu-yuzu-citrus": {
+    "category": "fruit",
+    "name_en": "Yuzu",
+    "name_jp": "柚子",
+    "name_romaji": "yuzu",
+    "note": "A thick-skinned citrus whose aromatic zest and bracingly tart juice carry notes of grapefruit, mandarin, and something like pine — the flesh itself is too sour and seedy for eating raw. Its perfume reaches full depth in the cold months, floating in the tōji bath on winter solstice night, brightening ponzu for nabemono, and lending its oils to sweets that mark the year's turning.",
+    "peak": "Late autumn through winter solstice, when frost sharpens the fragrance",
+    "source": "Yuzu (yuzu citrus)"
   }
 }

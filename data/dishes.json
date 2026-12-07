@@ -223,6 +223,14 @@
     "season": "High summer, when the heat is most oppressive",
     "source": "goya no shiraae"
   },
+  "hakusai-no-tsukemono": {
+    "name_en": "Napa cabbage pickles",
+    "name_jp": "白菜の漬物",
+    "name_romaji": "hakusai no tsukemono",
+    "note": "Whole or quartered napa cabbage heads are layered with salt and weighted until they release their liquid, yielding a bright, crunchy pickle with a clean vegetal tang. The dish belongs to early winter because hakusai reaches its peak after a hard frost — cold stress converts the starches in the outer leaves to sugars, giving the pickle its characteristic mild sweetness.",
+    "season": "Late autumn through winter, when the first frosts sweeten the leaves",
+    "source": "Hakusai no tsukemono"
+  },
   "hakusai-to-buta-niku-no-mille-feuille-nabe": {
     "name_en": "Layered napa cabbage and pork belly hot pot",
     "name_jp": "白菜と豚肉のミルフィーユ鍋",
@@ -302,6 +310,14 @@
     "note": "The engawa — the thin, gelatinous muscle running along the flounder's dorsal and ventral fins — is brushed with soy or salt and grilled until its collagen-rich flesh turns slightly crisp at the edges while remaining silken within. Hirame reach peak condition in the coldest months when they store fat against the chill, and this prized cut, scarce even from a large fish, appears on plates during the brief window before spawning depletes their reserves.",
     "season": "Late winter through early spring, when flounder are fattest from cold waters",
     "source": "Hirame no engawa-yaki"
+  },
+  "hirame-no-karaage": {
+    "name_en": "Deep-fried flounder",
+    "name_jp": "平目の唐揚げ",
+    "name_romaji": "hirame no karaage",
+    "note": "Hirame fillets are dusted in potato starch and fried until the coating shatters against the teeth, the white meat inside barely set and sweet. The flatfish fattens through the coldest months, its flesh reaching peak density just as plum blossoms begin to open — a dish that belongs to that threshold between winter's depth and spring's first stirring.",
+    "season": "Late winter through early spring, when cold waters firm the flesh",
+    "source": "Hirame no karaage"
   },
   "hirame-no-kobujime": {
     "name_en": "Kelp-cured flounder",
@@ -799,6 +815,14 @@
     "season": "Deep winter, when Tokyo leeks reach their sweetest",
     "source": "Negi-ma nabe"
   },
+  "negi-miso-yaki": {
+    "name_en": "Grilled miso with green onion",
+    "name_jp": "葱味噌焼き",
+    "name_romaji": "negi-miso yaki",
+    "note": "Segments of thick negi are grilled until charred and tender, then topped with a sweetened miso glaze and finished under high heat until bubbling. The long white shafts of winter negi, having concentrated their sugars through frost, become almost custard-soft beneath the savory crust—a warming dish for the coldest months when the fields lie dormant.",
+    "season": "Late autumn through early spring, when negi reaches its peak sweetness",
+    "source": "Negi-miso yaki"
+  },
   "negi-shio-butadon": {
     "name_en": "Salt-leek pork rice bowl",
     "name_jp": "ねぎ塩豚丼",
@@ -1210,6 +1234,14 @@
     "note": "Fresh corn kernels are bound loosely with a light tempura batter and deep-fried into a lacy, shattered disc — the edges golden and crisp, the center bursting with milky sweetness. This kakiage arrives when summer corn is so tender it can be eaten raw, its sugars not yet converted to starch, each kernel a small reservoir of the season's accumulated heat.",
     "season": "High summer, when corn reaches peak sweetness in late July through August",
     "source": "Tomorokoshi no kakiage"
+  },
+  "tsubaki-mochi": {
+    "name_en": "Camellia mochi",
+    "name_jp": "椿餅",
+    "name_romaji": "tsubaki-mochi",
+    "note": "A soft mochi filled with sweet bean paste, sandwiched between two glossy camellia leaves whose waxy surfaces keep the rice cake from sticking to fingers. This ancient confection appears when wild camellias open in temple gardens and mountain forests, their deep red petals falling against lingering snow — one of the earliest sweets of the Japanese calendar, mentioned even in The Tale of Genji.",
+    "season": "Late winter to early spring, when camellia trees bloom",
+    "source": "Tsubaki-mochi"
   },
   "tsurumurasaki-no-goma-ae": {
     "name_en": "Malabar spinach with sesame dressing",

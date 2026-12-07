@@ -4398,5 +4398,106 @@
       "closing": "器に置かれた一つの橘、濃い緑の葉に添えられて——冬の灯、内から照らす。"
     },
     "_sent_on": "2026-12-02"
+  },
+  "67": {
+    "en": {
+      "summary": "Heavy grey clouds seal the sky like a lid, and the cold settles into everything — a hush falls over the landscape as true winter takes hold.",
+      "opening": "The sky descends, pressing close to the earth under layers of slate and pewter. Morning frost lingers past noon in shadowed places, and breath hangs visible in the still air. This is the moment when autumn's last warmth vanishes completely, replaced by a silence that feels almost physical.",
+      "nature_notes": "Migratory birds have mostly passed through; the skies belong now to crows and sparrows huddled in bare branches. Camellias begin to open their waxy blooms in temple gardens, startlingly vivid against the monochrome landscape. Ponds grow still and dark, their surfaces occasionally rippled by the last koi seeking the warmer depths.",
+      "seasonal_produce": {
+        "fruits": [
+          "Mikan (satsuma mandarin)",
+          "Yuzu (yuzu citrus)",
+          "Ringo (apple)",
+          "Kaki (persimmon)"
+        ],
+        "vegetables": [
+          "Negi (Japanese long onion)",
+          "Hakusai (napa cabbage)",
+          "Shungiku (chrysanthemum greens)",
+          "Gobō (burdock root)"
+        ],
+        "fish": [
+          "Hirame (olive flounder)",
+          "Buri (yellowtail)",
+          "Ankou (monkfish)"
+        ]
+      },
+      "seasonal_dishes": [
+        {
+          "name": "Negi-miso yaki",
+          "description": "Long onions grilled until charred and sweet, glazed with miso — a warming side dish that celebrates the season's most essential allium."
+        },
+        {
+          "name": "Hirame no karaage",
+          "description": "Flounder fillets dusted in potato starch and fried until golden, served with grated daikon — simple preparation honoring the fish at its winter peak."
+        },
+        {
+          "name": "Hakusai no tsukemono",
+          "description": "Fresh napa cabbage quick-pickled with kelp and chili — bright acidity cutting through rich winter meals."
+        },
+        {
+          "name": "Tsubaki-mochi",
+          "description": "Rice cakes pressed between salted camellia leaves, their subtle fragrance evoking the first winter blooms appearing in temple grounds."
+        }
+      ],
+      "cultural_note": "December 8th marks Haribuyō, the memorial day for sewing needles. Women offer their worn and broken needles to shrines, pressing them into blocks of soft tofu or konnyaku as a gesture of gratitude for their service. This practice reflects the deep respect for tools and implements woven through Japanese craft traditions.",
+      "haiku": {
+        "japanese": "空閉ざし椿一輪紅を灯す",
+        "romaji": "sora tozashi / tsubaki ichirin / kurenai wo tomosu",
+        "english": "Sky sealed shut — / a single camellia / lights its crimson flame"
+      },
+      "closing": "In the garden, a camellia bud swells imperceptibly, holding its color close against the grey."
+    },
+    "ja": {
+      "summary": "鉛色の雲が空を覆い、冷気がすべてに染み込む——本格的な冬の訪れを告げる静寂が大地に降りる。",
+      "opening": "空は低く垂れ込め、灰色の蓋が大地を押さえつけるように閉ざされる。日陰に残る霜は昼を過ぎても消えず、息は白く凍りつく。秋の名残の温もりは完全に消え去り、あとには身を包むような静けさだけが残る。",
+      "nature_notes": "渡り鳥はすでに通り過ぎ、空にはただ鴉と雀が裸木に身を寄せ合う。寺の庭では椿がほころび始め、その艶やかな紅が冬枯れの景色に鮮やかな彩りを添える。池は暗く静まり返り、鯉が暖かい水底を求めてわずかに水面を揺らす。",
+      "seasonal_produce": {
+        "fruits": [
+          "蜜柑",
+          "柚子",
+          "林檎",
+          "柿"
+        ],
+        "vegetables": [
+          "長葱",
+          "白菜",
+          "春菊",
+          "牛蒡"
+        ],
+        "fish": [
+          "鮃（ひらめ）",
+          "鰤",
+          "鮟鱇"
+        ]
+      },
+      "seasonal_dishes": [
+        {
+          "name": "葱味噌焼き",
+          "description": "長葱を炭火で焼き、焦げ目がつくまで甘みを引き出し、味噌を塗って仕上げる——冬の食卓に欠かせない一品。"
+        },
+        {
+          "name": "鮃の唐揚げ",
+          "description": "片栗粉をまぶしてからりと揚げた鮃を、おろし大根とともに——寒鮃の旨味を生かす素朴な調理。"
+        },
+        {
+          "name": "白菜の漬物",
+          "description": "昆布と唐辛子で浅漬けにした白菜の、さっぱりとした酸味が濃厚な冬の料理を引き立てる。"
+        },
+        {
+          "name": "椿餅",
+          "description": "塩漬けの椿の葉で餅を挟んだ菓子——庭に咲き始めた冬の花を思わせる、ほのかな香りが漂う。"
+        }
+      ],
+      "cultural_note": "十二月八日は「針供養」の日。一年間使い古した針を豆腐やこんにゃくに刺し、神社や寺に納めて労をねぎらう。道具への感謝を忘れない日本の手仕事の心が、この風習に息づいている。",
+      "haiku": {
+        "japanese": "空閉ざし椿一輪紅を灯す",
+        "romaji": "sora tozashi / tsubaki ichirin / kurenai wo tomosu",
+        "english": "Sky sealed shut — / a single camellia / lights its crimson flame"
+      },
+      "closing": "庭の椿の蕾が、灰色の空を背に、静かに紅を膨らませている。"
+    },
+    "_sent_on": "2026-12-07"
   }
 }
