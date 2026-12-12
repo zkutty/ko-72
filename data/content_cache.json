@@ -4499,5 +4499,98 @@
       "closing": "庭の椿の蕾が、灰色の空を背に、静かに紅を膨らませている。"
     },
     "_sent_on": "2026-12-07"
+  },
+  "68": {
+    "en": {
+      "summary": "The deepest cold settles in as bears disappear into mountainside dens, and the world above grows still and muffled.",
+      "opening": "A hush has fallen over the mountains. The air bites with a clarity that makes distant peaks seem close enough to touch, while closer at hand, frost crystals bloom on fallen leaves like tiny flowers of ice. This is the season when even the forest seems to hold its breath, waiting.",
+      "nature_notes": "Bears have completed their final foraging and retreated deep into hillside caves, their heartbeats slowing to a whisper. Wild boar move through bamboo groves at dusk, their breath visible in the freezing air. The last migrating waterfowl have arrived at their wintering lakes, and the sky takes on that particular winter blue—pale near the horizon, deepening to cobalt overhead.",
+      "seasonal_produce": {
+        "fruits": [
+          "Mikan (satsuma mandarin)",
+          "Yuzu (citron)",
+          "Ringo (apple)",
+          "Kaki (persimmon)"
+        ],
+        "vegetables": [
+          "Napa cabbage",
+          "Japanese leek (negi)",
+          "Daikon radish",
+          "Kabu (turnip)"
+        ],
+        "fish": [
+          "Anglerfish (ankō)",
+          "Yellowtail (buri)",
+          "Cod (tara)"
+        ]
+      },
+      "seasonal_dishes": [
+        {
+          "name": "Nabe-yaki udon",
+          "description": "Udon simmered in an earthenware pot with egg, tempura, and vegetables—a one-pot meal that warms from the inside as temperatures plummet."
+        },
+        {
+          "name": "Buri no teriyaki",
+          "description": "Yellowtail glazed with soy and mirin, its rich winter fat making the flesh succulent and deeply savory."
+        },
+        {
+          "name": "Kabu no mushi-mono",
+          "description": "Steamed turnip with ginkgo and shrimp in a delicate ankake sauce, capturing the pure sweetness that cold weather draws from root vegetables."
+        }
+      ],
+      "cultural_note": "December 13th marks Shōgatsu-kotohajime, the traditional beginning of New Year preparations. Households begin the ōsōji, or great cleaning, sweeping away the year's accumulated dust and disorder. This is also when many families purchase their kagami-mochi and New Year decorations, the bustle of preparation contrasting with nature's deepening stillness.",
+      "haiku": {
+        "japanese": "熊眠る山の奥より水の音",
+        "romaji": "kuma nemuru / yama no oku yori / mizu no oto",
+        "english": "The bear sleeps— / from deep within the mountain / the sound of water"
+      },
+      "closing": "In the cave's darkness, a slow heartbeat; above, woodsmoke rises straight into the windless sky."
+    },
+    "ja": {
+      "summary": "熊が山の穴に籠もり、冷え込みが一段と厳しくなる頃。",
+      "opening": "山々に深い静寂が降りてきた。夜明け前の空気は刃のように冷たく、枯れ葉の上には霜の結晶が星のように散らばる。森全体が息を潜め、何かを待っているかのような気配が漂う。",
+      "nature_notes": "熊は最後の食い溜めを終え、山腹の穴蔵へと姿を消した。鼓動は次第にゆるやかになり、春まで長い眠りにつく。猪は竹林の縁を夕暮れ時に歩き、白い息を吐く。冬の渡り鳥たちは越冬地の湖に落ち着き、空は地平線近くで淡く、真上では深い群青に染まる。",
+      "seasonal_produce": {
+        "fruits": [
+          "蜜柑",
+          "柚子",
+          "林檎",
+          "柿"
+        ],
+        "vegetables": [
+          "白菜",
+          "長葱",
+          "大根",
+          "蕪"
+        ],
+        "fish": [
+          "鮟鱇（あんこう）",
+          "鰤（ぶり）",
+          "真鱈"
+        ]
+      },
+      "seasonal_dishes": [
+        {
+          "name": "鍋焼きうどん",
+          "description": "土鍋で煮込んだうどんに卵や天ぷらを添えた、冷え切った体を芯から温める冬の定番。"
+        },
+        {
+          "name": "鰤の照り焼き",
+          "description": "脂の乗った寒鰤を醤油と味醂で艶よく焼き上げ、この時季ならではの濃厚な旨味を味わう。"
+        },
+        {
+          "name": "蕪の蒸し物",
+          "description": "蕪を丸ごと蒸し、海老や銀杏とともに餡をかけて供する、寒さが引き出す甘みを堪能する一品。"
+        }
+      ],
+      "cultural_note": "十二月十三日は「正月事始め」。新年を迎える準備が本格的に始まる日とされ、各家庭では大掃除に取りかかる。煤払いをして一年の穢れを落とし、鏡餅や正月飾りを整える。自然が静まり返る中、人の暮らしは新しい年に向けてにわかに動き出す。",
+      "haiku": {
+        "japanese": "熊眠る山の奥より水の音",
+        "romaji": "kuma nemuru / yama no oku yori / mizu no oto",
+        "english": "The bear sleeps— / from deep within the mountain / the sound of water"
+      },
+      "closing": "穴の闘の中、ゆるやかな鼓動が続く。その上の空へ、囲炉裏の煙がまっすぐ立ち昇ってゆく。"
+    },
+    "_sent_on": "2026-12-12"
   }
 }

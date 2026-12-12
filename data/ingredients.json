@@ -269,6 +269,15 @@
     "peak": "Late autumn through winter, when cold nights concentrate their fragrance",
     "source": "Chrysanthemum greens (shungiku)"
   },
+  "cod-tara": {
+    "category": "fish",
+    "name_en": "Cod",
+    "name_jp": "鱈",
+    "name_romaji": "tara",
+    "note": "The kanji for tara combines fish with snow, marking this as the definitive cold-weather catch — its flesh turns impossibly white and sweet as waters chill, the flakes separating into clean, tender layers in hot nabe. Tara arrives with the year's first heavy snowfalls, its mild richness anchoring the warming one-pot dishes that define Japanese tables from December through February.",
+    "peak": "Deep winter, when snow blankets the Sea of Japan coast",
+    "source": "Cod (tara)"
+  },
   "conger-eel": {
     "category": "fish",
     "name_en": "Conger eel",
@@ -2463,6 +2472,15 @@
     "note": "A citrus whose fragrance arrives before its flavor — the rind's volatile oils carry notes of pine, thyme, and bitter orange blossom, prized more for zest and juice than flesh. On tōji, the winter solstice, whole fruits float in steaming baths across Japan, their essence believed to ward off colds and ease the body into the year's darkest passage.",
     "peak": "Late autumn through winter solstice, when the first true cold sharpens its oils",
     "source": "Yuzu"
+  },
+  "yuzu-citron": {
+    "category": "fruit",
+    "name_en": "Yuzu",
+    "name_jp": "柚子",
+    "name_romaji": "yuzu",
+    "note": "A rough-skinned citrus whose aromatic zest and bracingly tart juice perfume everything from ponzu to sweets, prized less for eating whole than for the oils that burst from its dimpled rind. At tōji, the winter solstice, whole fruits float in steaming baths—yuzu-yu—their scent rising with the steam to ward off colds and welcome the returning light.",
+    "peak": "Late autumn through winter solstice, when frost sharpens the fragrance",
+    "source": "Yuzu (citron)"
   },
   "yuzu-citrus": {
     "category": "fruit",

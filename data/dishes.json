@@ -119,6 +119,14 @@
     "season": "Deep winter, when buri arrives fat from cold northern seas",
     "source": "Buri daikon"
   },
+  "buri-no-teriyaki": {
+    "name_en": "Yellowtail glazed with sweet soy",
+    "name_jp": "鰤の照り焼き",
+    "name_romaji": "buri no teriyaki",
+    "note": "Thick steaks of yellowtail are pan-seared and basted repeatedly with a reduction of soy, mirin, and sake until the flesh takes on a mahogany lacquer. The dish marks the season when buri migrates south through the Sea of Japan, its flesh so rich with fat that fishermen call the winter catch kan-buri — 'cold yellowtail' — and families serve it at New Year tables as an auspicious fish whose name echoes the word for success.",
+    "season": "Deep winter, when the fish runs fat with cold-sea oils",
+    "source": "Buri no teriyaki"
+  },
   "daikon-to-buta-bara-no-nimono": {
     "name_en": "Simmered daikon and pork belly",
     "name_jp": "大根と豚バラの煮物",
@@ -423,6 +431,14 @@
     "season": "Early autumn, when winter squash sweetens after the first cool nights",
     "source": "Kabocha no soboro-an"
   },
+  "kabu-no-mushi-mono": {
+    "name_en": "Steamed turnip",
+    "name_jp": "蕪の蒸し物",
+    "name_romaji": "kabu no mushi-mono",
+    "note": "Small white turnips are grated or sliced thin, then gently steamed until translucent, often crowned with ginkgo nuts or lily bulbs and dressed in a delicate ankake sauce thickened with kuzu starch. The dish belongs to the coldest weeks of winter, when kabu pulled from frozen soil taste almost candy-sweet and the warm, cloud-soft texture offers quiet comfort against the chill.",
+    "season": "Deep winter, when frost has concentrated the sugars in root vegetables",
+    "source": "Kabu no mushi-mono"
+  },
   "kabu-no-soboro-ni": {
     "name_en": "Turnip simmered with crumbled meat",
     "name_jp": "蕪のそぼろ煮",
@@ -718,6 +734,14 @@
     "note": "Thinly sliced myōga ginger buds and cucumber are briefly salted, then dressed in a light mixture of rice vinegar and sugar, served cold. The dish appears when summer heat makes appetite falter — myōga's clean, resinous bite cuts through humidity the way a sudden breeze parts still air.",
     "season": "High summer, when myōga shoots push through shade-damp soil",
     "source": "Myōga to kyūri no sunomono"
+  },
+  "nabe-yaki-udon": {
+    "name_en": "Clay-pot simmered udon",
+    "name_jp": "鍋焼きうどん",
+    "name_romaji": "nabeyaki udon",
+    "note": "Thick wheat noodles simmer in a small earthenware pot with tempura prawn, egg, kamaboko, and whatever vegetables the kitchen has at hand, arriving at the table still bubbling. This is cold-weather comfort food — the individual pot keeps the broth scalding through the last bite, and the lid lifted at the table releases steam that fogs the diner's glasses, a small ritual of winter warmth.",
+    "season": "Deep winter, when frost settles on the eaves",
+    "source": "Nabe-yaki udon"
   },
   "naga-negi-no-nuta-ae": {
     "name_en": "Long green onions in mustard-miso dressing",
