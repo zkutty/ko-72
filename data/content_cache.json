@@ -4592,5 +4592,106 @@
       "closing": "穴の闘の中、ゆるやかな鼓動が続く。その上の空へ、囲炉裏の煙がまっすぐ立ち昇ってゆく。"
     },
     "_sent_on": "2026-12-12"
+  },
+  "69": {
+    "en": {
+      "summary": "Rivers run silver as salmon mass in cold currents, fighting upstream through December's deepening chill.",
+      "opening": "The air bites with a clarity that belongs only to late December. Along northern rivers, the water runs iron-grey beneath low clouds, and if you stand at the bank long enough, you can feel the vibration of hundreds of bodies pressing against the current. Woodsmoke rises from villages, and the mountains have turned to silhouettes behind veils of falling snow.",
+      "nature_notes": "Salmon crowd the river mouths and begin their final ascent, their silver flanks now mottled with the red and purple of spawning dress. Bears make their last forays before denning, gorging on spent fish along gravel banks. The deciduous forests stand bare, and the only movement in the understory is the occasional flutter of a wren seeking shelter from sleet.",
+      "seasonal_produce": {
+        "fruits": [
+          "Mikan (satsuma mandarin)",
+          "Yuzu (yuzu citron)",
+          "Kaki (persimmon)",
+          "Ringo (apple)"
+        ],
+        "vegetables": [
+          "Negi (Japanese long onion)",
+          "Daikon (Japanese radish)",
+          "Kabu (turnip)",
+          "Shungiku (chrysanthemum greens)"
+        ],
+        "fish": [
+          "Sake (chum salmon)",
+          "Hirame (olive flounder)",
+          "Ankō (monkfish)"
+        ]
+      },
+      "seasonal_dishes": [
+        {
+          "name": "Sake no kasujiru",
+          "description": "A warming soup of salmon simmered in sake lees, the dish that sustains fishing villages through the coldest days of the salmon run."
+        },
+        {
+          "name": "Ikura no醤油漬け (salmon roe marinated in soy)",
+          "description": "Fresh roe from just-caught salmon, cured briefly in soy and sake, each bead bursting with the taste of the winter river."
+        },
+        {
+          "name": "Ishikari-nabe",
+          "description": "Hokkaido's iconic salmon hot pot, where chunks of salmon simmer with vegetables in miso broth, a one-pot meal against the northern cold."
+        },
+        {
+          "name": "Kabura-mushi",
+          "description": "Steamed grated turnip draped over white fish, its delicate sweetness a quiet counterpoint to the season's heavier fare."
+        }
+      ],
+      "cultural_note": "In the Tōhoku and Hokkaido regions, the return of the salmon has been celebrated for centuries with rituals of gratitude. Fishermen offer the first catch to local shrines, and families prepare aramaki-jake—whole salt-cured salmon—to hang in the eaves, preserving the bounty through the long winter. The salmon's journey upstream, returning to the place of its birth, has long symbolized perseverance and the honoring of origins.",
+      "haiku": {
+        "japanese": "川瀬鳴る鮭の背中に雪降りて",
+        "romaji": "kawase naru / sake no senaka ni / yuki furite",
+        "english": "river rapids sound— / snow falling softly upon / the salmon's broad back"
+      },
+      "closing": "Somewhere upstream, in water too shallow for passage, a salmon rests against stone, its journey almost complete, as the year itself prepares to turn."
+    },
+    "ja": {
+      "summary": "川面が銀色に染まる——鮭が群れをなし、産卵のため冷たい流れを遡る季節。",
+      "opening": "十二月も押し詰まり、空気は痛いほど澄み切っている。北国の川では、鉛色の水面の下を無数の影が動き、その重なり合う力が岸辺にまで伝わってくる。山は雪雲の向こうに霞み、集落からは薪を焚く煙がまっすぐに立ち上る。",
+      "nature_notes": "鮭たちは河口に集まり、やがて本流へと遡上を始める。銀色だった体は婚姻色に染まり、赤や紫の斑紋が浮かぶ。川岸では熊が最後の荒食いをし、落葉した森の下草では、時折ミソサザイが霙を避けて羽ばたくばかり。",
+      "seasonal_produce": {
+        "fruits": [
+          "蜜柑",
+          "柚子",
+          "柿",
+          "林檎"
+        ],
+        "vegetables": [
+          "長葱",
+          "大根",
+          "蕪",
+          "春菊"
+        ],
+        "fish": [
+          "鮭",
+          "鮃",
+          "鮟鱇"
+        ]
+      },
+      "seasonal_dishes": [
+        {
+          "name": "鮭の粕汁",
+          "description": "酒粕の芳醇な香りと鮭の脂が溶け合う、漁村の冬を支えてきた滋養の一椀。"
+        },
+        {
+          "name": "いくらの醤油漬け",
+          "description": "獲れたての鮭から取り出した卵を醤油と酒で漬け込み、一粒ごとに冬の川の味わいが弾ける。"
+        },
+        {
+          "name": "石狩鍋",
+          "description": "北海道を代表する郷土料理、味噌仕立ての汁に鮭の切り身と野菜がたっぷり入った身体の芯まで温まる鍋。"
+        },
+        {
+          "name": "蕪蒸し",
+          "description": "すりおろした蕪を白身魚にふんわりとのせて蒸し上げる、冬の淡い甘みを味わう繊細な一品。"
+        }
+      ],
+      "cultural_note": "東北や北海道では、鮭の遡上は古くから感謝とともに迎えられてきた。初漁の鮭は神社に奉納され、家庭では新巻鮭を軒先に吊るして冬の保存食とする。生まれた川へ戻る鮭の姿は、故郷を忘れぬ心、困難に立ち向かう姿として尊ばれてきた。",
+      "haiku": {
+        "japanese": "川瀬鳴る鮭の背中に雪降りて",
+        "romaji": "kawase naru / sake no senaka ni / yuki furite",
+        "english": "river rapids sound— / snow falling softly upon / the salmon's broad back"
+      },
+      "closing": "遡上の果て、浅瀬の石に身を寄せる一尾の鮭——その旅路が終わろうとする頃、一年もまた静かに暮れてゆく。"
+    },
+    "_sent_on": "2026-12-17"
   }
 }

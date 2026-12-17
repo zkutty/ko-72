@@ -391,6 +391,14 @@
     "season": "Late summer through early autumn, as the second fig harvest ripens",
     "source": "Ichijiku no goma-ae"
   },
+  "ikura-no-salmon-roe-marinated-in-soy": {
+    "name_en": "Salmon roe marinated in soy sauce",
+    "name_jp": "いくらの醤油漬け",
+    "name_romaji": "ikura no shōyuzuke",
+    "note": "Fresh salmon roe is gently separated from its membrane, rinsed in salted water, then steeped in a mixture of soy sauce, sake, and mirin until each orb turns jewel-dark and bursts with concentrated brine. The ikura season follows the salmon runs of Hokkaido's rivers in September and October, when fishermen's wives prepare the year's supply and the first bowls of ikura-don appear steaming on autumn tables.",
+    "season": "Early autumn, when chum salmon begin their river ascent",
+    "source": "Ikura no醤油漬け (salmon roe marinated in soy)"
+  },
   "isaki-no-shioyaki": {
     "name_en": "Salt-grilled chicken grunt",
     "name_jp": "伊佐木の塩焼き",
@@ -398,6 +406,14 @@
     "note": "A whole chicken grunt, scored and rubbed with coarse salt, grilled over charcoal until the skin blisters and the oils pool in the cuts. The fish reaches peak flavor just as hydrangeas begin to bloom, its flesh still firm from cold spring waters yet layered with the first sweetness of warming seas.",
     "season": "Early summer, when isaki run fat before the rains",
     "source": "Isaki no shioyaki"
+  },
+  "ishikari-nabe": {
+    "name_en": "Salmon and miso hot pot",
+    "name_jp": "石狩鍋",
+    "name_romaji": "ishikari-nabe",
+    "note": "A hearty nabe of salmon chunks, tofu, and vegetables simmered in a rich miso broth, often finished with a knob of butter. Named for the Ishikari River where autumn salmon runs have fed the region for centuries, this fisherman's dish warms against the first bitter winds sweeping down from Siberia.",
+    "season": "Late autumn through early winter, when salmon return to Hokkaido's rivers",
+    "source": "Ishikari-nabe"
   },
   "iwashi-no-umeni": {
     "name_en": "Sardines simmered with pickled plum",
@@ -454,6 +470,14 @@
     "note": "Small white turnips are sliced thin and pressed briefly with salt and strips of yuzu peel, releasing a bright, citrus-floral brine that clings to each translucent crescent. The dish appears just as yuzu reaches its fragrant peak in December, the yellow rind a fleeting luxury before the fruit's essential oils fade with the year.",
     "season": "Early winter, when the first hard frosts sweeten the turnips",
     "source": "Kabu to yuzu no asazuke"
+  },
+  "kabura-mushi": {
+    "name_en": "Steamed turnip with white fish",
+    "name_jp": "蕪蒸し",
+    "name_romaji": "kabura-mushi",
+    "note": "Grated turnip is folded with egg white, draped over a fillet of white fish or tofu, then steamed until the whole becomes a trembling, cloud-soft dome served in a pool of light dashi-based sauce. It is a dish of snow country kitchens, the turnip's cold-sweetened flesh echoing the muffled quiet of fields under winter white.",
+    "season": "Deep winter, when turnips reach their sweetest after the first hard frosts",
+    "source": "Kabura-mushi"
   },
   "kaki-no-namer": {
     "name_en": "Minced persimmon tartare",
@@ -926,6 +950,14 @@
     "note": "Thick salmon fillets are placed on a hot griddle with cabbage, onions, and sweet white miso, then covered to steam until the fish flakes and the vegetables caramelize at the edges. This fisherman's dish from Hokkaido marks the aki-aji season when chum salmon return fat and silver from the sea, their flesh deepening to coral as the birch forests turn gold.",
     "season": "Autumn, when Hokkaido salmon run upstream",
     "source": "Sake no chanchan-yaki"
+  },
+  "sake-no-kasujiru": {
+    "name_en": "Salmon and sake lees soup",
+    "name_jp": "鮭の粕汁",
+    "name_romaji": "sake no kasujiru",
+    "note": "A warming soup built on sake kasu — the fragrant, slightly sweet lees pressed from freshly brewed sake — simmered with salted salmon, daikon, and root vegetables until the broth turns cloudy and rich. It appears in January and February when kura release their first kasu of the season, the paste still soft and alive with yeast, offering both nourishment against the cold and a way to use the salted salmon preserved since autumn's spawning run.",
+    "season": "Deep winter, when sake brewing reaches its peak",
+    "source": "Sake no kasujiru"
   },
   "sanma-no-kabayaki": {
     "name_en": "Grilled pacific saury in sweet soy glaze",

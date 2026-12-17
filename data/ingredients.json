@@ -71,6 +71,15 @@
     "peak": "Deep winter, when the Joban coast waters reach their coldest",
     "source": "Anglerfish (ankō)"
   },
+  "ank-monkfish": {
+    "category": "fish",
+    "name_en": "Monkfish",
+    "name_jp": "鮟鱇",
+    "name_romaji": "ankō",
+    "note": "This grotesque bottom-dweller yields surprisingly delicate white meat and a liver so rich it's called 'foie gras of the sea,' prized when winter waters run coldest. In Ibaraki and other coastal prefectures, ankō-nabe becomes the essential hot pot for warming bodies through the darkest months, the fish traditionally hung and butchered in a technique called tsurushi-giri because its gelatinous body cannot hold its shape on a cutting board.",
+    "peak": "Deep winter, when bitter cold firms the flesh and swells the liver",
+    "source": "Ankō (monkfish)"
+  },
   "ankou-monkfish": {
     "category": "fish",
     "name_en": "Monkfish",
@@ -1687,6 +1696,15 @@
     "peak": "Late autumn through winter, when cold currents fatten the flesh",
     "source": "Saba (mackerel)"
   },
+  "sake-chum-salmon": {
+    "category": "fish",
+    "name_en": "Chum salmon",
+    "name_jp": "鮭",
+    "name_romaji": "sake",
+    "note": "The flesh deepens from pale coral to burnished orange as the fish return from northern seas, their fat content peaking just before the spawning run strips them lean. In the Japanese kitchen, every part finds purpose—roe becomes ikura gleaming in ceramic bowls, bellies are salted for winter stores, and the backbone yields stock that warms the year's coldest mornings.",
+    "peak": "Autumn through early winter, when rivers run cold and silver",
+    "source": "Sake (chum salmon)"
+  },
   "sake-salmon": {
     "category": "fish",
     "name_en": "Salmon",
@@ -2508,6 +2526,15 @@
     "note": "A citrus prized not for its flesh but for its intensely aromatic rind and juice — the oils release a floral, pine-edged brightness that cuts through the heaviness of winter dishes. Sliced into hot pots, squeezed over grilled fish, or floated whole in the winter solstice bath, yuzu marks the year's darkest days with sharp, clarifying scent.",
     "peak": "Late autumn through winter solstice, when frost sharpens its fragrance",
     "source": "Yuzu (Japanese citron)"
+  },
+  "yuzu-yuzu-citron": {
+    "category": "fruit",
+    "name_en": "Yuzu",
+    "name_jp": "柚子",
+    "name_romaji": "yuzu",
+    "note": "A citrus prized less for its flesh than for its intensely aromatic zest and juice — the oils release a floral, pine-edged perfume that cuts through the richest winter dishes. Its arrival marks the tōji bathing ritual, when whole fruits float in hot baths to warm the body and ward off colds as the year turns toward its darkest days.",
+    "peak": "Late autumn through winter solstice, when frost sharpens the fragrance",
+    "source": "Yuzu (yuzu citron)"
   },
   "yuzu-yuzu-citrus": {
     "category": "fruit",
