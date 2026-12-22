@@ -4693,5 +4693,106 @@
       "closing": "遡上の果て、浅瀬の石に身を寄せる一尾の鮭——その旅路が終わろうとする頃、一年もまた静かに暮れてゆく。"
     },
     "_sent_on": "2026-12-17"
+  },
+  "70": {
+    "en": {
+      "summary": "In the depths of winter's darkest days, the self-heal plant quietly sends up new shoots beneath the frost, a hidden stirring of life.",
+      "opening": "The winter solstice has just passed, and these are the year's shortest days. Morning frost lingers late on temple stones, and the air carries the mineral scent of cold earth. Yet beneath the brittle grass, natsukarekusa—the self-heal plant that withered in summer—now pushes tender green shoots through frozen ground, as if answering some ancient rhythm the sun cannot yet explain.",
+      "nature_notes": "Crows gather in bare persimmon trees at dusk, their calls sharp against the still air. The last camellia buds hold tight, waiting for January's warmth. Ponds have begun to skin with ice at their edges, and the morning sky takes on that particular winter clarity—pale blue deepening to white near the horizon, where breath becomes visible.",
+      "seasonal_produce": {
+        "fruits": [
+          "Mikan (satsuma mandarin)",
+          "Yuzu (citron)",
+          "Ichigo (strawberry)",
+          "Kaki (persimmon)"
+        ],
+        "vegetables": [
+          "Napa cabbage",
+          "Japanese leek",
+          "Daikon radish",
+          "Komatsuna (Japanese mustard spinach)"
+        ],
+        "fish": [
+          "Buri (yellowtail)",
+          "Fugu (pufferfish)",
+          "Ankou (monkfish)"
+        ]
+      },
+      "seasonal_dishes": [
+        {
+          "name": "Tōji kabocha",
+          "description": "Simmered winter squash eaten on the solstice to ward off illness and invoke good fortune for the coming year."
+        },
+        {
+          "name": "Yuzu-yu",
+          "description": "A fragrant yuzu citrus bath taken during the solstice nights to warm the body and purify the spirit."
+        },
+        {
+          "name": "Nanakusa-gayu preparations",
+          "description": "Though eaten in January, the gathering and drying of winter herbs begins now in preparation for the seven-herb rice porridge."
+        },
+        {
+          "name": "Negima-jiru",
+          "description": "A warming soup of sweet winter leeks and tuna simmered in dashi, perfect for the year's coldest evenings."
+        }
+      ],
+      "cultural_note": "The winter solstice, Tōji, marks a turning point—after this, days slowly lengthen. Traditionally, people eat kabocha squash and take yuzu baths on this day, practices rooted in the belief that yellow foods and fragrant citrus strengthen the body against winter illness. At temples across Japan, special solstice prayers are offered, and many families place yuzu in their household shrines.",
+      "haiku": {
+        "japanese": "枯草の下に芽吹くや冬至かな",
+        "romaji": "karekusa no / shita ni mebuku ya / tōji kana",
+        "english": "beneath dead grasses / something begins to sprout— / the winter solstice"
+      },
+      "closing": "Somewhere beneath the frozen garden, green is already dreaming its way toward spring."
+    },
+    "ja": {
+      "summary": "一年で最も昼が短い冬至のころ、夏に枯れた靫草がひそかに新芽を伸ばし始める。",
+      "opening": "冬至を過ぎたばかりの朝、霜柱が庭石に白く残る。空気は澄み、吐く息が白い。夏に枯れ果てた靫草が、凍てついた土の下でひっそりと若芽を起こしている。太陽がまだ力を取り戻さぬうちから、草は春への準備を始めている。",
+      "nature_notes": "夕暮れどき、裸の柿の木に烏が集まり、鳴き声が冷えた空に響く。椿の蕾は固く、開花は年明けを待つ。池の縁には薄氷が張り始め、朝の空は冬特有の透明感をたたえている——淡い青が地平線近くで白に溶けていく。",
+      "seasonal_produce": {
+        "fruits": [
+          "蜜柑",
+          "柚子",
+          "苺",
+          "柿"
+        ],
+        "vegetables": [
+          "白菜",
+          "長葱",
+          "大根",
+          "小松菜"
+        ],
+        "fish": [
+          "鰤",
+          "河豚",
+          "鮟鱇"
+        ]
+      },
+      "seasonal_dishes": [
+        {
+          "name": "冬至南瓜",
+          "description": "冬至に食べる南瓜の煮物。無病息災と運気上昇を願う。"
+        },
+        {
+          "name": "柚子湯",
+          "description": "冬至の夜に柚子を浮かべた湯に浸かり、身体を温め邪気を払う。"
+        },
+        {
+          "name": "七草の準備",
+          "description": "正月七日に備え、野に出て春の七草を探し始めるころ。"
+        },
+        {
+          "name": "葱鮪汁",
+          "description": "甘みを増した冬の長葱と鮪を出汁で煮た汁物。冷えた体に染み渡る。"
+        }
+      ],
+      "cultural_note": "冬至は陰が極まり、陽に転じる節目の日。この日に南瓜を食べ、柚子湯に浸かる習わしは、黄色い食べ物と香りの強い柑橘が邪気を払い、風邪を防ぐと信じられてきたことに由来する。寺社では冬至祭が行われ、一陽来復の御守りを求める人々で賑わう。",
+      "haiku": {
+        "japanese": "枯草の下に芽吹くや冬至かな",
+        "romaji": "karekusa no / shita ni mebuku ya / tōji kana",
+        "english": "beneath dead grasses / something begins to sprout— / the winter solstice"
+      },
+      "closing": "凍てつく庭の下で、すでに緑は春を夢見ている。"
+    },
+    "_sent_on": "2026-12-22"
   }
 }

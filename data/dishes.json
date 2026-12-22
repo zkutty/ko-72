@@ -783,6 +783,14 @@
     "season": "Late autumn through winter, when the fish fattens before spawning",
     "source": "Nametagarei no nitsuke"
   },
+  "nanakusa-gayu-preparations": {
+    "name_en": "Seven-herb rice porridge",
+    "name_jp": "七草粥",
+    "name_romaji": "nanakusa-gayu",
+    "note": "A thin rice porridge simmered with seven wild spring herbs — seri, nazuna, gogyō, hakobera, hotokenoza, suzuna, and suzushiro — their tender leaves stirred in just before serving. Eaten on the seventh morning of the new year to rest a stomach wearied by rich osechi feasts, the faintly bitter greens carry the first green breath of the year still cold in the fields.",
+    "season": "January 7th, the Festival of Seven Herbs",
+    "source": "Nanakusa-gayu preparations"
+  },
   "nashi-no-mizore-ae": {
     "name_en": "Pear dressed in grated daikon",
     "name_jp": "梨のみぞれ和え",
@@ -886,6 +894,14 @@
     "note": "A thin wheat batter pancake heaped with sliced green onions, cooked on a griddle until the edges crisp and the negi turn soft and sweet, finished with soy sauce or ponzu rather than the thick sauce of its cousin okonomiyaki. The dish belongs to the cold months when Kujo negi from Kyoto and other regional varieties concentrate their sugars after the first hard frosts, their white shanks becoming mild enough to eat in generous quantities.",
     "season": "Late autumn through winter, when frost-sweetened negi reach their peak",
     "source": "Negi-yaki"
+  },
+  "negima-jiru": {
+    "name_en": "Tuna and leek soup",
+    "name_jp": "葱鮪汁",
+    "name_romaji": "negima-jiru",
+    "note": "A clear dashi broth simmered with chunks of fatty tuna belly and thick rounds of negi leek, the fish releasing its oils into the liquid while the leek turns silken and sweet. This was once a thrifty Edo-period dish using toro cuts that sushi vendors discarded as too oily, now transformed into a warming bowl that captures winter's gift — leeks made tender and concentrated by cold nights, their sharpness gentled into something almost creamy.",
+    "season": "Deep winter, when frost-sweetened leeks reach their peak",
+    "source": "Negima-jiru"
   },
   "negima-yaki": {
     "name_en": "Grilled leek and tuna skewers",
@@ -1219,6 +1235,14 @@
     "season": "High summer, when winter melon reaches its peak sweetness",
     "source": "Tōgan to ebi no nimono"
   },
+  "t-ji-kabocha": {
+    "name_en": "Winter solstice simmered squash",
+    "name_jp": "冬至かぼちゃ",
+    "name_romaji": "tōji kabocha",
+    "note": "Kabocha squash simmered in a sweet soy broth until tender, its orange flesh yielding to the slightest pressure of chopsticks. Eaten on the winter solstice to ward off illness and invite good fortune, its deep golden color echoing the sun's warmth on the darkest day of the year.",
+    "season": "Winter solstice, the year's longest night",
+    "source": "Tōji kabocha"
+  },
   "t-morokoshi-gohan": {
     "name_en": "Corn rice",
     "name_jp": "とうもろこしご飯",
@@ -1386,5 +1410,13 @@
     "note": "Skewered tofu, daikon, or konnyaku is grilled until the edges char, then brushed with sweet white miso brightened by fresh yuzu zest and juice. The dish arrives as yuzu trees hang heavy with golden fruit in November, their perfume a cold-weather greeting that cuts through the richness of the caramelized glaze.",
     "season": "Late autumn through early winter, when yuzu reaches peak fragrance",
     "source": "Yuzu-miso dengaku"
+  },
+  "yuzu-yu": {
+    "name_en": "Yuzu citrus bath",
+    "name_jp": "柚子湯",
+    "name_romaji": "yuzu-yu",
+    "note": "Whole yuzu fruits are floated in a hot bath, their oils releasing into the steam to warm the body and perfume the skin. The practice marks tōji, when daylight begins its slow return; the golden citrus echoes the sun one wishes to summon, and its sharp fragrance is said to ward off winter colds.",
+    "season": "Winter solstice, the longest night of the year",
+    "source": "Yuzu-yu"
   }
 }

@@ -431,6 +431,15 @@
     "peak": "Late autumn through winter, when cold currents firm the flesh",
     "source": "Flounder"
   },
+  "fugu-pufferfish": {
+    "category": "fish",
+    "name_en": "Pufferfish",
+    "name_jp": "河豚",
+    "name_romaji": "fugu",
+    "note": "The flesh is translucent as rice paper, sliced so thin you can see the pattern of the plate beneath — its texture a clean snap between the teeth, the taste almost absent yet somehow profound. Fugu season marks the year's deepest cold, when fishermen in Shimonoseki brave bitter winds and licensed chefs perform their careful knife work, transforming danger into the most refined of winter luxuries.",
+    "peak": "Deep winter, from first frost through the coldest weeks of February",
+    "source": "Fugu (pufferfish)"
+  },
   "fugu-tiger-puffer": {
     "category": "fish",
     "name_en": "Tiger puffer",
@@ -719,6 +728,15 @@
     "peak": "Late winter through spring, when greenhouse cultivation meets rising warmth",
     "source": "Ichigo (strawberries)"
   },
+  "ichigo-strawberry": {
+    "category": "fruit",
+    "name_en": "Strawberry",
+    "name_jp": "苺",
+    "name_romaji": "ichigo",
+    "note": "Japanese strawberries are bred for sweetness and fragrance over tartness, their flesh so tender it bruises at a glance — varieties like Amaou and Tochiotome yield berries with a perfumed intensity that fills the room when you slice one open. They arrive as the first true gift of approaching spring, their red gleam a promise kept between the plum blossoms and the cherry.",
+    "peak": "Late winter through mid-spring, when greenhouse warmth meets cool nights",
+    "source": "Ichigo (strawberry)"
+  },
   "isaki-grunt": {
     "category": "fish",
     "name_en": "Chicken grunt",
@@ -754,6 +772,15 @@
     "note": "Named for the sixteen seeds that line each slender pod, these beans snap with a grassy sweetness and cook to a silken texture that green beans cannot match. In the Obon season, they appear in shōjin ryōri offerings and simple ohitashi, their deep green a quiet counterpoint to the summer's relentless brightness.",
     "peak": "High summer, when the cicadas reach full chorus",
     "source": "Jūroku-sasage (yard-long beans)"
+  },
+  "japanese-leek": {
+    "category": "vegetable",
+    "name_en": "Japanese leek",
+    "name_jp": "長葱",
+    "name_romaji": "naganegi",
+    "note": "The long white stems, blanched by mounding earth against them as they grow, turn silken and faintly sweet when grilled until charred at the edges, releasing a gentle sulfurous perfume. Essential to winter nabe pots and yakitori stands alike, naganegi marks the season when the body craves warmth and the kitchen fills with steam.",
+    "peak": "Deep winter, when frost sweetens the white shanks beneath frozen soil",
+    "source": "Japanese leek"
   },
   "japanese-leek-naga-negi": {
     "category": "vegetable",
