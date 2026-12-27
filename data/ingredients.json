@@ -764,6 +764,15 @@
     "peak": "Late autumn through winter, when cold currents fatten the flesh",
     "source": "Iwashi (sardine)"
   },
+  "iyo-kan-iyo-citrus": {
+    "category": "fruit",
+    "name_en": "Iyo citrus",
+    "name_jp": "伊予柑",
+    "name_romaji": "iyokan",
+    "note": "A thick-skinned mandarin hybrid from Ehime Prefecture, prized for its loose, easy-peeling segments and a fragrance that floods the room the moment you break the rind — honey-sweet with a bright, almost floral edge. It arrives when winter citrus begins to wane, bridging the gap before spring's first strawberries.",
+    "peak": "Late winter through early spring, when cold-stored sweetness reaches its depth",
+    "source": "iyo-kan (Iyo citrus)"
+  },
   "j-roku-sasage-yard-long-beans": {
     "category": "vegetable",
     "name_en": "Yard-long bean",
@@ -1089,6 +1098,15 @@
     "note": "Named for the striped wheel-like pattern that curves along its shell, this prawn offers flesh that is sweet, firm, and faintly translucent — prized raw as odori, still quivering, or graced by the lightest tempura batter. It marks the season when edomae sushi reaches its quiet peak, the prawn poached just so, brushed with sweet soy, and pressed warm against seasoned rice.",
     "peak": "Early summer through autumn, when waters warm along the Inland Sea",
     "source": "Kuruma-ebi (Japanese tiger prawn)"
+  },
+  "kuwaigata-arrowhead": {
+    "category": "vegetable",
+    "name_en": "Arrowhead",
+    "name_jp": "慈姑",
+    "name_romaji": "kuwai",
+    "note": "A small aquatic tuber with pale blue-grey skin and a distinctive sprouting tip, prized for its dense, chestnut-like flesh that turns creamy when simmered in dashi. The upward-reaching shoot symbolizes advancement and ambition, making kuwai an auspicious fixture in osechi ryōri boxes that welcome the new year.",
+    "peak": "Late winter through New Year, when frost sweetens the corms",
+    "source": "kuwaigata (arrowhead)"
   },
   "ky-ri-cucumber": {
     "category": "vegetable",
@@ -1416,6 +1434,15 @@
     "peak": "High summer through early autumn, when humidity hangs thick and appetites falter",
     "source": "茗荷 (myoga ginger)"
   },
+  "naga-negi-japanese-long-onion": {
+    "category": "vegetable",
+    "name_en": "Japanese long onion",
+    "name_jp": "長葱",
+    "name_romaji": "naga-negi",
+    "note": "These pale, thick-shafted alliums develop their trademark sweetness only after repeated freezing, the cold converting starches to sugar in the tightly furled layers. Charred whole over binchōtan or simmered soft in nabemono, they mark the season when the kitchen turns inward and the body craves warmth.",
+    "peak": "Deep winter, when frost sweetens the white shanks",
+    "source": "naga-negi (Japanese long onion)"
+  },
   "naga-negi-long-green-onion": {
     "category": "vegetable",
     "name_en": "Long green onion",
@@ -1433,6 +1460,15 @@
     "note": "These thick-stalked alliums develop their finest character after hard freezes, the cold converting starches to sugars in the blanched stems that can reach a forearm's length. Grilled whole over charcoal until charred and collapsing into silken sweetness, they anchor winter nabemono and appear alongside yakitori as the essential counterpoint to rich meats.",
     "peak": "Deep winter, when frost sweetens the buried white shafts",
     "source": "Naga-negi (long welsh onion)"
+  },
+  "namako-sea-cucumber": {
+    "category": "fish",
+    "name_en": "Sea cucumber",
+    "name_jp": "海鼠",
+    "name_romaji": "namako",
+    "note": "Not a fish but an echinoderm, prized for its cartilaginous crunch and faint brine — sliced thin as konowata or dressed simply with ponzu, it yields to the teeth like nothing else in the sea. A fixture of winter tables and New Year spreads, its slow creep across the seafloor mirrors the season's own unhurried darkness.",
+    "peak": "Deep winter, when cold seas firm the flesh",
+    "source": "namako (sea cucumber)"
   },
   "nametagarei-slime-flounder": {
     "category": "fish",

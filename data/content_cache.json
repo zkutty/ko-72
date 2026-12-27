@@ -4794,5 +4794,106 @@
       "closing": "凍てつく庭の下で、すでに緑は春を夢見ている。"
     },
     "_sent_on": "2026-12-22"
+  },
+  "71": {
+    "en": {
+      "summary": "In the final days of the year, as the longest nights settle over the land, male deer begin to shed their antlers in the mountain forests.",
+      "opening": "The year draws to its close in a hush of cold and stillness. Frost etches itself onto bamboo leaves before dawn, and the air carries the mineral scent of approaching snow. In distant mountains, the great stags stand quieter now, their antlers loosening—a silent unburdening before the wheel turns again.",
+      "nature_notes": "Male deer, their autumn rut long past, begin dropping their antlers in the high forests. The shed bone lies pale against dark leaf litter, already claimed by mice seeking calcium. Crows gather in bare persimmon trees at dusk, their calls carrying far in the dense cold air. The rivers run low and clear, ice forming at their edges in lacework patterns.",
+      "seasonal_produce": {
+        "fruits": [
+          "mikan (satsuma mandarin)",
+          "yuzu citrus",
+          "kaki (persimmon)",
+          "iyo-kan (Iyo citrus)"
+        ],
+        "vegetables": [
+          "kuwaigata (arrowhead)",
+          "gobō (burdock root)",
+          "naga-negi (Japanese long onion)",
+          "renkon (lotus root)"
+        ],
+        "fish": [
+          "buri (yellowtail)",
+          "hirame (flounder)",
+          "namako (sea cucumber)"
+        ]
+      },
+      "seasonal_dishes": [
+        {
+          "name": "namako no sunomono",
+          "description": "Thinly sliced sea cucumber dressed in ponzu vinegar, its briny chew embodying the cold depths of winter seas."
+        },
+        {
+          "name": "ozōni",
+          "description": "New Year's soup with mochi rice cakes, now being prepared in households as the year's final days unfold."
+        },
+        {
+          "name": "kuwai no nimono",
+          "description": "Simmered arrowhead bulbs, their sprouting tips symbolizing growth in the coming year, essential to osechi preparations."
+        },
+        {
+          "name": "toshikoshi soba",
+          "description": "Year-crossing buckwheat noodles eaten on New Year's Eve, their length promising longevity and their easy cutting releasing the old year's troubles."
+        }
+      ],
+      "cultural_note": "These final days of the year, called nenmatsu, are devoted to ōsōji—the great cleaning. Families sweep out the old year's dust, air tatami, and polish butsudan altars. On the 28th, kadomatsu pine decorations and shimenawa sacred ropes appear at doorways. The 31st brings the deep gong of temple bells striking 108 times at joya no kane, releasing humanity's worldly attachments as the antlered stags release their crowns to the forest floor.",
+      "haiku": {
+        "japanese": "角落ちて鹿の眼の澄む年の暮",
+        "romaji": "tsuno ochite / shika no me no sumu / toshi no kure",
+        "english": "antlers fallen— / the deer's eyes grow clear / at year's end"
+      },
+      "closing": "In the forest, a stag lifts his lightened head toward the pale winter sky, and somewhere a temple bell waits to ring in the silence between one year and the next."
+    },
+    "ja": {
+      "summary": "一年で最も長い夜が続くこの頃、山深い森では牡鹿の角が自然と落ち始める。",
+      "opening": "年の瀬の静けさが、すべてを包み込む。夜明け前、笹の葉に霜が白く結晶し、空気は雪の予感を孕んで冷たく澄む。遠い山では、秋の盛りを過ぎた牡鹿が角を落とし始める——新しい年を迎える前の、静かな身軽さ。",
+      "nature_notes": "牡鹿は発情期を終え、重たかった角を山中でひっそりと落とす。落ちた角は朽ち葉の上で白く、野鼠や小動物がカルシウムを求めて齧りに来る。裸の柿の木には烏が集まり、その声が冷気に響く。川は澄み、岸辺にはレースのような薄氷が張り始める。",
+      "seasonal_produce": {
+        "fruits": [
+          "蜜柑",
+          "柚子",
+          "柿",
+          "伊予柑"
+        ],
+        "vegetables": [
+          "慈姑（くわい）",
+          "牛蒡",
+          "長葱",
+          "蓮根"
+        ],
+        "fish": [
+          "鰤",
+          "鮃",
+          "海鼠（なまこ）"
+        ]
+      },
+      "seasonal_dishes": [
+        {
+          "name": "海鼠の酢の物",
+          "description": "薄く切った海鼠をポン酢で和えたもの。冬の海の冷たさとこりこりとした食感が、この季節の味わい。"
+        },
+        {
+          "name": "お雑煮",
+          "description": "餅を入れた正月の汁物。各家庭でそれぞれの味が仕込まれ、新年を迎える準備が進む。"
+        },
+        {
+          "name": "慈姑の煮物",
+          "description": "芽が出る姿が「芽出たい」に通じ、おせち料理に欠かせない縁起物。ほっくりとした甘みが年末の膳を彩る。"
+        },
+        {
+          "name": "年越し蕎麦",
+          "description": "大晦日に食す蕎麦。長く細い麺に長寿を願い、切れやすさで旧年の厄を断ち切る。"
+        }
+      ],
+      "cultural_note": "年末のこの時期は「大掃除」の季節。一年の埃を払い、畳を上げて風を通し、仏壇を磨く。二十八日には門松や注連縄を飾り、家々は新年を迎える支度を整える。大晦日の深夜、寺院の鐘が百八回打ち鳴らされる「除夜の鐘」——煩悩を手放すその響きは、角を落とす鹿のように、古いものを静かに解き放つ営みと重なる。",
+      "haiku": {
+        "japanese": "角落ちて鹿の眼の澄む年の暮",
+        "romaji": "tsuno ochite / shika no me no sumu / toshi no kure",
+        "english": "antlers fallen— / the deer's eyes grow clear / at year's end"
+      },
+      "closing": "角を落とした牡鹿は、軽くなった頭を冬空へ向ける。そのとき、どこかの寺で、まだ鳴らぬ鐘が静かに新年を待っている。"
+    },
+    "_sent_on": "2026-12-27"
   }
 }

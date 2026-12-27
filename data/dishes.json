@@ -631,6 +631,14 @@
     "season": "Late autumn through New Year, when chestnuts have fully ripened",
     "source": "Kuri kinton"
   },
+  "kuwai-no-nimono": {
+    "name_en": "Simmered arrowhead",
+    "name_jp": "慈姑の煮物",
+    "name_romaji": "kuwai no nimono",
+    "note": "Arrowhead corms are simmered in a light dashi broth seasoned with soy, mirin, and a touch of sugar until tender through, their dense flesh taking on a chestnut-like sweetness. The pointed tip of each corm resembles a sprouting bud, making kuwai an auspicious symbol of ambition and growth—essential to the osechi jubako that greets the year.",
+    "season": "New Year, through the first weeks of January",
+    "source": "kuwai no nimono"
+  },
   "ky-ri-no-ichiyazuke": {
     "name_en": "Overnight pickled cucumber",
     "name_jp": "胡瓜の一夜漬け",
@@ -774,6 +782,14 @@
     "note": "Thick white sections of long onion are blanched until silken, then dressed in a pale gold sauce of white miso whisked with rice vinegar and hot mustard. The dish marks the final weeks of winter when naga-negi, having converted their starches to sugar against the cold, taste almost confectionery — a last gift from the frozen earth before spring greens arrive.",
     "season": "Late winter to early spring, when frost-sweetened onions reach their peak",
     "source": "Naga-negi no nuta-ae"
+  },
+  "namako-no-sunomono": {
+    "name_en": "Sea cucumber in vinegar",
+    "name_jp": "海鼠の酢の物",
+    "name_romaji": "namako no sunomono",
+    "note": "Thinly sliced sea cucumber dressed in sanbaizu—a mixture of rice vinegar, soy sauce, and a touch of mirin—sometimes scattered with fine-cut sudachi zest or grated daikon. The creature is harvested when winter seas turn bitter cold, its flesh at peak firmness, and appears on New Year tables as a bracing counterpoint to the sweetness of osechi, the texture a quiet shock against the tongue.",
+    "season": "Deep winter, from the winter solstice through the coldest weeks of January",
+    "source": "namako no sunomono"
   },
   "nametagarei-no-nitsuke": {
     "name_en": "Simmered marbled sole",
@@ -926,6 +942,14 @@
     "note": "Whole okra pods are blanched briefly to preserve their snap, then steeped in dashi-based broth and served cold, their cut surfaces revealing the pale seeds within their star-shaped chambers. The dish arrives when summer heat peaks and appetites falter — the cool, mucilaginous texture and clean broth offering a gentle path back to eating.",
     "season": "High summer, when okra pods are tender and prolific",
     "source": "Okra no ohitashi"
+  },
+  "oz-ni": {
+    "name_en": "New Year's mochi soup",
+    "name_jp": "お雑煮",
+    "name_romaji": "ozōni",
+    "note": "A clear or miso-based soup centered on soft mochi rice cakes, with additions varying by region — Kyoto favors white miso and round mochi, while Kantō uses a soy-dashi broth with toasted squares. Eaten on the morning of January 1st, it carries the year's first fire from the kitchen hearth into the body, the stretching mochi symbolizing longevity and the unbroken thread of family gathered at the low table.",
+    "season": "New Year's Day through the first week of January",
+    "source": "ozōni"
   },
   "rakkyo-no-amazuzuke": {
     "name_en": "Sweet vinegar-pickled scallions",
@@ -1314,6 +1338,14 @@
     "note": "Fresh corn kernels are bound loosely with a light tempura batter and deep-fried into a lacy, shattered disc — the edges golden and crisp, the center bursting with milky sweetness. This kakiage arrives when summer corn is so tender it can be eaten raw, its sugars not yet converted to starch, each kernel a small reservoir of the season's accumulated heat.",
     "season": "High summer, when corn reaches peak sweetness in late July through August",
     "source": "Tomorokoshi no kakiage"
+  },
+  "toshikoshi-soba": {
+    "name_en": "Year-crossing buckwheat noodles",
+    "name_jp": "年越し蕎麦",
+    "name_romaji": "toshikoshi soba",
+    "note": "Long buckwheat noodles served in a simple dashi broth, often topped with tempura, negi, or a raw egg — the slender strands deliberately left uncut. The noodles are eaten to ensure longevity and good fortune, their length symbolizing the hope that one's life will extend smoothly into the coming year, while their fragility reminds the eater to let go of hardships before the temple bells finish their hundred-and-eight tolls.",
+    "season": "New Year's Eve, eaten before midnight",
+    "source": "toshikoshi soba"
   },
   "tsubaki-mochi": {
     "name_en": "Camellia mochi",
