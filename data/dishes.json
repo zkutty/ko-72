@@ -559,6 +559,14 @@
     "season": "Late autumn through early spring, when the leaves are most tender",
     "source": "Kikuna no karashi-ae"
   },
+  "kinkan-no-kanroni": {
+    "name_en": "Candied kumquats",
+    "name_jp": "金柑の甘露煮",
+    "name_romaji": "kinkan no kanroni",
+    "note": "Whole kumquats are simmered slowly in sugar syrup until translucent and tender, their bitter pith softened into honeyed sweetness. They appear on New Year tables and throughout the coldest weeks, their golden color thought to invite prosperity while their high vitamin content guards against winter colds.",
+    "season": "Late winter, when kumquats ripen to deep gold",
+    "source": "Kinkan no kanroni"
+  },
   "kinki-no-nitsuke": {
     "name_en": "Simmered thornyhead rockfish",
     "name_jp": "金目の煮付け",
@@ -606,6 +614,14 @@
     "note": "Delicate fillets of kisu, a slender white-fleshed fish prized for its clean sweetness, are dipped in cold batter and fried until the coating crisps to pale gold while the flesh stays almost translucent. The fish appears in coastal markets just as the rainy season lifts, its lightness a welcome counterpoint to the humidity — eaten with a pinch of salt rather than heavy sauce, it tastes of the bright days finally arriving.",
     "season": "Early summer, when the shallows warm and the fish run silver",
     "source": "Kisu no tempura"
+  },
+  "komatsuna-no-nimono": {
+    "name_en": "Simmered komatsuna greens",
+    "name_jp": "小松菜の煮物",
+    "name_romaji": "komatsuna no nimono",
+    "note": "Japanese mustard spinach simmered briefly in dashi seasoned with soy and mirin, the leaves kept just tender enough to yield under chopsticks while the stems retain a clean bite. Komatsuna reaches its peak after the first hard frosts of early winter, when cold stress converts the starches to sugars and the once-sharp leaves turn mild and faintly sweet.",
+    "season": "Late autumn through winter, when frost sweetens the leaves",
+    "source": "Komatsuna no nimono"
   },
   "komatsuna-to-aburaage-no-nibitashi": {
     "name_en": "Simmered komatsuna and fried tofu in seasoned broth",
@@ -710,6 +726,14 @@
     "note": "The serrated leaves of Egyptian spinach are blanched briefly, then steeped in chilled dashi and soy, releasing their characteristic viscous quality that clings to the tongue. This mucilaginous green thrives in the brutal humidity of late July and August, its slippery texture offering relief when the body craves something cool and easily swallowed.",
     "season": "High summer, when the leaves are tender and heat demands cooling dishes",
     "source": "Moroheiya no ohitashi"
+  },
+  "mugi-mochi-shiruko": {
+    "name_en": "Barley rice cake in sweet red bean soup",
+    "name_jp": "麦餅汁粉",
+    "name_romaji": "mugi-mochi shiruko",
+    "note": "Chewy mochi made from roasted barley flour floats in a warm bath of sweetened azuki, the grain lending a toasty, slightly rustic depth that white rice cakes cannot match. The dish appears when the mugi harvest fills granaries in the fifth month, a humble celebration of the year's first threshing.",
+    "season": "Late spring to early summer, when new-harvest barley arrives",
+    "source": "Mugi-mochi shiruko"
   },
   "mugi-toro-gohan": {
     "name_en": "Barley rice with grated mountain yam",
@@ -1330,6 +1354,14 @@
     "note": "Thin slices of fresh Pacific cod are swished through a kombu-based broth at the table, then dipped in ponzu with grated daikon. The fish is at its sweetest and fattiest when the character for cod — 鱈, written with the radicals for fish and snow — becomes literal: tara season peaks as blizzards drive the fish into shallow waters along the Hokuriku coast.",
     "season": "Deep winter, when snow falls on the Sea of Japan coast",
     "source": "Tara-chiri"
+  },
+  "tara-no-kasujiru": {
+    "name_en": "Cod and sake lees soup",
+    "name_jp": "鱈の粕汁",
+    "name_romaji": "tara no kasujiru",
+    "note": "A warming miso-based soup enriched with sake lees, featuring chunks of winter cod alongside root vegetables like daikon and carrot. The dish appears in January and February when fresh sake kasu becomes available from breweries, its fermenting warmth believed to fortify the body against the coldest days of the year.",
+    "season": "Deep winter, when sake brewing is at its peak",
+    "source": "Tara no kasujiru"
   },
   "tomorokoshi-no-kakiage": {
     "name_en": "Corn fritter tempura",

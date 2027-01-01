@@ -982,6 +982,15 @@
     "peak": "Late autumn through winter, when cold nights concentrate their fragrance",
     "source": "Kikuna (chrysanthemum greens)"
   },
+  "kinkan-kumquat": {
+    "category": "fruit",
+    "name_en": "Kumquat",
+    "name_jp": "金柑",
+    "name_romaji": "kinkan",
+    "note": "A citrus eaten whole — the thin, fragrant skin yields sweetness while the pale flesh beneath carries a sharp, bracing sourness that clears the palate. Simmered in honey or sugar syrup, kinkan becomes a traditional remedy for winter sore throats, its golden gleam a small sun against the grey months.",
+    "peak": "Late winter, from Daikan through Risshun, when cold deepens the sugars",
+    "source": "Kinkan (kumquat)"
+  },
   "kinki-thornyhead-rockfish": {
     "category": "fish",
     "name_en": "Thornyhead rockfish",
@@ -990,6 +999,15 @@
     "note": "A deep-water fish with skin that turns brilliant vermilion when cooked, its flesh so rich with fat that it bastes itself while simmering, yielding meat that separates into silken flakes. Prized in Hokkaido for nabe and simmered dishes during the coldest months, kinki arrives at winter tables like stored sunlight — its very name written with characters meaning 'joy' and 'fortune.'",
     "peak": "Deep winter, when the Sea of Okhotsk currents run coldest",
     "source": "Kinki (thornyhead rockfish)"
+  },
+  "kinme-dai-splendid-alfonsino": {
+    "category": "fish",
+    "name_en": "Splendid alfonsino",
+    "name_jp": "金目鯛",
+    "name_romaji": "kinme-dai",
+    "note": "A deep-sea fish with scales of lacquered vermillion and large, gilt-rimmed eyes that give it its name — its flesh turns silken and sweet when simmered in soy and mirin, the fat melting into the braising liquid. In the cold months, particularly around the Izu Peninsula, kinme-dai no nitsuke appears as a warming centerpiece, its richness answering the body's need for sustenance against the chill.",
+    "peak": "Deep winter through early spring, when cold currents concentrate its fat",
+    "source": "Kinme-dai (splendid alfonsino)"
   },
   "kinmedai-golden-eye-snapper": {
     "category": "fish",
@@ -1551,6 +1569,15 @@
     "note": "The long white stems, blanched by mounding soil against the stalks, turn creamy-soft when grilled until charred at the edges, releasing a sweetness that only cold nights can coax from alliums. Essential to nabemono and yakitori alike, negi marks the season when Japanese kitchens turn inward, building warmth from the inside out.",
     "peak": "Deep winter, when frost sweetens the pale shafts",
     "source": "Negi (Japanese long onion)"
+  },
+  "negi-long-green-onion": {
+    "category": "vegetable",
+    "name_en": "Long green onion",
+    "name_jp": "葱",
+    "name_romaji": "negi",
+    "note": "The blanched white shaft, earthed up through autumn, turns almost creamy when grilled—its outer layers charring to papery black while the core softens to a yielding sweetness impossible in warmer months. In nabemono and alongside grilled fish, negi marks the inward-turning season when the kitchen becomes the warmest room in the house.",
+    "peak": "Deep winter, when frost sweetens the white stems",
+    "source": "Negi (long green onion)"
   },
   "new-garlic": {
     "category": "vegetable",

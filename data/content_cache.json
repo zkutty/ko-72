@@ -4895,5 +4895,106 @@
       "closing": "角を落とした牡鹿は、軽くなった頭を冬空へ向ける。そのとき、どこかの寺で、まだ鳴らぬ鐘が静かに新年を待っている。"
     },
     "_sent_on": "2026-12-27"
+  },
+  "72": {
+    "en": {
+      "summary": "Beneath winter's snow, wheat sends up pale green shoots — a quiet miracle of growth in the coldest days.",
+      "opening": "The new year dawns under iron-grey skies, the world hushed beneath its blanket of frost. In fields across the countryside, something improbable stirs: wheat seedlings push upward through frozen soil, their tender green blades threading between crystals of snow. The air tastes of woodsmoke and promise, carrying that peculiar stillness that belongs only to these first days of January.",
+      "nature_notes": "Crows gather in bare persimmon trees, their calls sharp against the muffled landscape. Underground, earthworms have descended to deeper soil, while mice and voles move through tunnels beneath the snow crust. The winter sun hangs low even at midday, casting long blue shadows across rice paddies now transformed into mirrors of ice.",
+      "seasonal_produce": {
+        "fruits": [
+          "Mikan (satsuma mandarin)",
+          "Kinkan (kumquat)",
+          "Iyo-kan (iyo citrus)",
+          "Yuzu (yuzu citrus)"
+        ],
+        "vegetables": [
+          "Daikon (Japanese radish)",
+          "Negi (long green onion)",
+          "Komatsuna (Japanese mustard spinach)",
+          "Shungiku (garland chrysanthemum)"
+        ],
+        "fish": [
+          "Tara (Pacific cod)",
+          "Kinme-dai (splendid alfonsino)",
+          "Hirame (olive flounder)"
+        ]
+      },
+      "seasonal_dishes": [
+        {
+          "name": "Mugi-mochi shiruko",
+          "description": "Toasted rice cakes made with barley flour served in sweet red bean soup, honoring the wheat that perseveres beneath the snow."
+        },
+        {
+          "name": "Tara no kasujiru",
+          "description": "A warming soup of cod simmered in sake lees, its rich milky broth perfect for restoring warmth after New Year's visiting."
+        },
+        {
+          "name": "Komatsuna no nimono",
+          "description": "Tender Japanese mustard greens simmered with fried tofu, a simple dish that returns the body to quiet nourishment after festive excess."
+        },
+        {
+          "name": "Kinkan no kanroni",
+          "description": "Whole kumquats simmered in honey syrup until translucent, their bittersweet brightness a counterpoint to winter's heaviness."
+        }
+      ],
+      "cultural_note": "These days mark the continuation of shōgatsu observances, when families return from shrine visits and settle into the contemplative quiet of early January. Many households still display kadomatsu at their gates — those arrangements of pine and bamboo that welcome ancestral spirits — and the wheat sprouting unseen beneath snow carries ancient associations with resilience and the agricultural year's hidden beginnings.",
+      "haiku": {
+        "japanese": "雪の下麦の芽青し初明かり",
+        "romaji": "yuki no shita / mugi no me aoshi / hatsu-akari",
+        "english": "beneath the snow / wheat shoots show their green — / first light of the year"
+      },
+      "closing": "In the silence between one year and the next, the wheat knows what we forget: that growth begins in darkness, in cold, in the patient faith of roots."
+    },
+    "ja": {
+      "summary": "雪の下で麦が青い芽を伸ばす——厳寒の中に宿る静かな生命の息吹。",
+      "opening": "松の内の空は鈍色に沈み、大地は霜と雪に覆われて音もなく眠る。けれど畑の土の下では、麦の芽がひそやかに首をもたげている。雪を割って伸びる青い刃のような葉。空気には焚火の匂いが混じり、新しい年の静けさが胸の奥まで沁みてくる。",
+      "nature_notes": "烏が裸の柿の木に群れ、その声だけが凍てついた野に響く。地中深く、蚯蚓は暖かい層へと潜り、野鼠たちは雪の下のトンネルをせわしなく行き来している。冬の陽は低く、昼でも長い影を曳き、氷の張った田んぼに淡い光が差す。",
+      "seasonal_produce": {
+        "fruits": [
+          "蜜柑",
+          "金柑",
+          "伊予柑",
+          "柚子"
+        ],
+        "vegetables": [
+          "大根",
+          "長葱",
+          "小松菜",
+          "春菊"
+        ],
+        "fish": [
+          "鱈",
+          "金目鯛",
+          "鮃"
+        ]
+      },
+      "seasonal_dishes": [
+        {
+          "name": "麦餅のしるこ",
+          "description": "麦を混ぜ込んだ餅を焼いて小豆汁に浮かべる——雪下に芽吹く麦への敬意を込めた一椀。"
+        },
+        {
+          "name": "鱈の粕汁",
+          "description": "寒鱈を酒粕で煮込んだ滋味深い汁物、正月の疲れた身体にじんわりと沁みる。"
+        },
+        {
+          "name": "小松菜の煮物",
+          "description": "油揚げと炊いた小松菜の煮浸し、祝い膳のあとの身体に優しい日常の味。"
+        },
+        {
+          "name": "金柑の甘露煮",
+          "description": "丸ごと蜜煮にした金柑、冬の重さをほぐすほろ苦い甘さ。"
+        }
+      ],
+      "cultural_note": "正月三が日を過ぎても松の内は続き、門松を飾ったまま静かに過ごす家も多い。この時期、雪の下で麦が芽を出すことは農耕の暦において一つの吉兆とされ、寒さの底にあっても生命が絶えず巡り続けることを人々に思い起こさせる。",
+      "haiku": {
+        "japanese": "雪の下麦の芽青し初明かり",
+        "romaji": "yuki no shita / mugi no me aoshi / hatsu-akari",
+        "english": "beneath the snow / wheat shoots show their green — / first light of the year"
+      },
+      "closing": "年の境をまたぐこの数日、麦は知っている——芽吹きは暗がりの中から始まるのだと。"
+    },
+    "_sent_on": "2027-01-01"
   }
 }
